@@ -1,7 +1,9 @@
 import {Page} from "../../components/Site";
 
 export const metadata = {
-  title: "About | Tomas Avaro Acosta"
+  title: "Professional Profile: OBC Courier",
+  description: "Meet Tomas Avaro Acosta, an on-board courier based in Barcelona. His experience, how he handles urgent assignments, and why partners trust him.",
+  alternates: { canonical: "/about" },
 };
 
 export default function About() {

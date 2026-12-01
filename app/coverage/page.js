@@ -1,7 +1,9 @@
 import {Page} from "../../components/Site";
 
 export const metadata = {
-  title: "Coverage & Capabilities | Tomas Avaro Acosta"
+  title: "Coverage & Operational Capabilities",
+  description: "Destinations, travel readiness, supported shipment types and availability for OBC and hand-carry assignments departing from Barcelona.",
+  alternates: { canonical: "/coverage" },
 };
 
 export default function Coverage() {

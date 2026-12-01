@@ -1,5 +1,6 @@
 import Link from "next/link";
 const caps=[["On-Board Courier (OBC)","Personal escort of your shipment on the flight, from handover to delivery."],["Urgent shipments","Rapid-response movement of time-critical items when freight is too slow."],["Hand-carry","Door-to-door personal custody for sensitive or high-value items."]];
+export const metadata = { alternates: { canonical: "/" } };
 export default function Home(){return(<>
 <section className="w sec"><p className="mut">On-Board Courier · Time-Critical Logistics · Barcelona el Prat Airport</p>
 <h1>Your urgent shipment, personally accompanied from origin to destination.</h1>
