@@ -46,8 +46,7 @@ export default function Coverage() {
 
       <h2>Availability</h2>
       <p>
-        Available to work with OBC brokers, logistics partners and direct
-        customers for urgent international assignments. I aim to remain
+        Available to work with OBC brokers, logistics partners and more for urgent international assignments. I aim to remain
         flexible and responsive to short-notice requests, with each mission
         assessed individually according to departure requirements, flight
         availability and operational feasibility. My commitment is to provide
